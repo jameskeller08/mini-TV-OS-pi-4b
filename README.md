@@ -1,4 +1,4 @@
-mini-TV
+mini-TV OS
 
 Features currently
 1. YouTube in beta currently
