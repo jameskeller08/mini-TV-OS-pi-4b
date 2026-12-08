@@ -1,5 +1,8 @@
 mini-TV OS
 
+The Setup:
+Easy just flash it with Raspberry Pi Imager and set it up with the GUI
+
 Features currently
 1. YouTube in beta currently
 2. whole bunch different settings app
