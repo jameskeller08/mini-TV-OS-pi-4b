@@ -1,3 +1,5 @@
+mini-TV
+
 Features currently
 1. YouTube in beta currently
 2. whole bunch different settings app
