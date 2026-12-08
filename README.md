@@ -2,9 +2,9 @@ mini-TV OS
 
 The Setup:
 
-1. you'll have to ask me to get the file cuz it's a pain to send because of the 2 gigabyte file limit
+1.you'll have to ask me to get the file cuz it's a pain to send because of the 2 gigabyte file limit
 
-  2.Easy just flash it with Raspberry Pi Imager and set it up with the GUI
+2.Easy just flash it with Raspberry Pi Imager and set it up with the GUI
 
 Features currently
 1. YouTube in beta currently
