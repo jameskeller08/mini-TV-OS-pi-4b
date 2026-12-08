@@ -22,3 +22,5 @@ More features coming soon in 0.5:
 2.SD cards supported probably going to take a while add
 
 3.faster loading times and booting up
+
+4.really early steam beta client will be available
