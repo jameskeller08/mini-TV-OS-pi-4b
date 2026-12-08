@@ -6,6 +6,7 @@ Features currently
 3. steam link
 4. full Apple AirPlay support on some Android
 5. overclocking support
+6. full gui and set up process
 
 This list will be updated quite often
 More features coming soon in 0.5:
