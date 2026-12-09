@@ -24,3 +24,5 @@ More features coming soon in 0.5:
 3.faster loading times and booting up: already done
 
 4.really early steam beta client will be available: already done
+
+5.adding sleep mode is an actual feature instead of shutdown
