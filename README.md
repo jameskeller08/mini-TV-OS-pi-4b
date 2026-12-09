@@ -31,9 +31,3 @@ More features coming soon in 0.5 and what hasn't been finished yet currently:
 5.adding sleep mode is an actual feature instead of shutdown
 
 6.more user customization like wallpapers and own custom themes
-
-What has already been done and waiting for the full release of 0.5:
-
-1.faster loading times and booting up: already done
-
-2.really early steam beta client will be available: already done
