@@ -14,6 +14,8 @@ Features currently
 5. overclocking support
 6. full gui and set up process
 
+
+
 This list will be updated quite often 
 More features coming soon in 0.5 and what hasn't been finished yet currently:
 
@@ -24,6 +26,8 @@ More features coming soon in 0.5 and what hasn't been finished yet currently:
 5.adding sleep mode is an actual feature instead of shutdown
 
 6.more user customization like wallpapers and own custom themes
+
+
 
 what has already been done and waiting for the full release of 0.5:
 
