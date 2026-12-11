@@ -20,6 +20,8 @@ What has already been done and waiting for the full release of 0.5:
 
 2.really early steam beta client will be available: already done
 
+3.PS2 beta emulator support: already done
+
 
 This list will be updated quite often 
 More features coming soon in 0.5 and what hasn't been finished yet currently:
